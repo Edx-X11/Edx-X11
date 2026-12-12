@@ -19,4 +19,4 @@ I build open-source desktop apps, command-line tools and VRChat world systems, w
 
 ### Get in touch
 
-Open to collaborating on Linux tools and open-source projects. Reach me on Discord at **E_DX**, or open an issue on any repository.
+Open to collaborating on Linux tools and open-source projects. Reach me on Discord at **spano._**, or open an issue on any repository.
