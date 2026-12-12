@@ -1,4 +1,4 @@
-## Hi, I'm Maddie (E_DX)
+## Hi, I'm Maddie/Matta (E_DX)
 
 I build open-source desktop apps, command-line tools and VRChat world systems, with a focus on Linux. Most projects ship with installers for Windows, macOS and Linux, automated builds and tests, and a shared visual identity, [E_DX Rose](https://github.com/Edx-X11/E_DX-Rose).
 
@@ -19,4 +19,4 @@ I build open-source desktop apps, command-line tools and VRChat world systems, w
 
 ### Get in touch
 
-Open to collaborating on Linux tools and open-source projects. Reach me on Discord at **spano._**, or open an issue on any repository.
+Open to collaborating on Linux tools and open-source projects. Email me at [matt@etworks.xyz](mailto:matt@etworks.xyz), find me on Discord as **spano._**, or open an issue on any repository. My portfolio and project wiki: [edx-x11.github.io/EDX-X11---My-Portfolio-](https://edx-x11.github.io/EDX-X11---My-Portfolio-/).
