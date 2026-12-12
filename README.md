@@ -1,25 +1,22 @@
-- 👋 Hi, I’m @Edx-X11 (Maddie, she/her)
-- 👀 I’m interested in all things Linux, plus VRChat worlds and Minecraft servers
-- 🌱 I make tools, apps, scripts and themes, mostly for my own setup, and share them in case they help you too
-- 💞️ I’m looking to collaborate on anything Linux related
-- 📫 How to reach me: Discord, my username is E_DX
+## Hi, I'm Maddie (E_DX)
 
-### 🔧 Main projects
+I build open-source desktop apps, command-line tools and VRChat world systems, with a focus on Linux. Most projects ship with installers for Windows, macOS and Linux, automated builds and tests, and a shared visual identity, [E_DX Rose](https://github.com/Edx-X11/E_DX-Rose).
 
-| Project | What it is |
+**Working with:** Java · C · Python · Bash · C# (UdonSharp) · JavaScript · GitHub Actions
+
+### Projects
+
+| Project | Description |
 |---|---|
-| [**rbi**](https://github.com/Edx-X11/rbi) | The RBIndustries command line: one Java jar for archiving projects, surveying Minecraft seeds, packing `.rbicrate` files and `rbi baafetch`. [Website](https://edx-x11.github.io/rbi/) |
-| [**EDX Quill**](https://github.com/Edx-X11/EDX-Quill) | A free document editor for Windows, Mac and Linux: opens Word files old and new (`.docx` and `.doc`) and Google Docs, exports PDF, keeps itself up to date. On Homebrew, and soon winget. [Website](https://edx-x11.github.io/EDX-Quill/) |
-| [**E_DX's Arch Install Script**](https://github.com/Edx-X11/E_DX-s-Arch-install-Script) | One-shot Arch Linux installer: KDE Plasma with my "Blood Moon" rice, NVIDIA drivers, Steam, VR and VRChat tools |
-| [**EDX Live Weather**](https://github.com/Edx-X11/E_DX-s-weather-script) | Live weather for VRChat worlds (VCC package), plus Windows and Linux apps. [Website](https://edx-x11.github.io/E_DX-s-weather-script/) |
-| [**EDX Screen Terminal Plus**](https://github.com/Edx-X11/EDX-Screen-Terminal-Plus) | A Minecraft server panel you run from your server folder, plus an in-game mod (Fabric, Quilt, NeoForge) |
-| [**MNH**](https://github.com/Edx-X11/MNH) | A Discord bot and web app for VRChat communities: VRChat account linking, levels, welcomes, roles and music |
-| [**E_DX Rose**](https://github.com/Edx-X11/E_DX-Rose) | My dark rose colour palette, with ports for terminals, editors, desktops and Discord. [Website](https://edx-x11.github.io/E_DX-Rose/) |
-| [**Gromfetch**](https://github.com/Edx-X11/Gromfetch) | A fast system-info fetch tool in C for Linux and Windows, with a one-click Windows Terminal installer |
+| [**EDX Quill**](https://github.com/Edx-X11/EDX-Quill) | Document editor for Windows, macOS and Linux. Opens Word (`.docx`, `.doc`) and Google Docs, exports PDF, HTML and Markdown, and updates itself. Available on Homebrew. [Website](https://edx-x11.github.io/EDX-Quill/) |
+| [**rbi**](https://github.com/Edx-X11/rbi) | Cross-platform command-line tool for archiving projects, searching Minecraft seeds and inspecting VRChat world projects. [Website](https://edx-x11.github.io/rbi/) |
+| [**EDX Live Weather**](https://github.com/Edx-X11/E_DX-s-weather-script) | Live weather for VRChat worlds as a VCC package, with companion apps for Windows and Linux. [Website](https://edx-x11.github.io/E_DX-s-weather-script/) |
+| [**EDX Screen Terminal Plus**](https://github.com/Edx-X11/EDX-Screen-Terminal-Plus) | Web control panel for Minecraft servers, with an in-game companion mod for Fabric, Quilt and NeoForge. |
+| [**MNH**](https://github.com/Edx-X11/MNH) | Discord bot and web dashboard for VRChat communities: account linking, levels, roles and music. |
+| [**E_DX's Arch Install Script**](https://github.com/Edx-X11/E_DX-s-Arch-install-Script) | Automated Arch Linux installer: KDE Plasma, NVIDIA drivers, Steam and a VR-ready setup. |
+| [**Gromfetch**](https://github.com/Edx-X11/Gromfetch) | Fast system-information tool written in C, for Linux and Windows. |
+| [**E_DX Rose**](https://github.com/Edx-X11/E_DX-Rose) | Dark colour theme with ports for terminals, editors, desktops and Discord. [Website](https://edx-x11.github.io/E_DX-Rose/) |
 
-Most of the other things here were made as part of education I was undertaking.
+### Get in touch
 
-<!---
-Edx-X11/Edx-X11 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Open to collaborating on Linux tools and open-source projects. Reach me on Discord at **E_DX**, or open an issue on any repository.
