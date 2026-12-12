@@ -19,4 +19,4 @@ I build open-source desktop apps, command-line tools and VRChat world systems, w
 
 ### Get in touch
 
-Open to collaborating on Linux tools and open-source projects. Email me at [matt@etworks.xyz](mailto:matt@etworks.xyz), find me on Discord as **spano._**, or open an issue on any repository. My portfolio and project wiki: [edx-x11.github.io/EDX-X11---My-Portfolio-](https://edx-x11.github.io/EDX-X11---My-Portfolio-/).
+Open to collaborating on Linux tools and open-source projects. Email me at [matt@etworks.xyz](mailto:matt@etworks.xyz), find me on Discord as **spano._**, or open an issue on any repository. My portfolio and project wiki: **[maddie.etworks.xyz](https://maddie.etworks.xyz/)**.
