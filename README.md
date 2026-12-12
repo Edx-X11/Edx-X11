@@ -8,7 +8,7 @@ I build open-source desktop apps, command-line tools and VRChat world systems, w
 
 | Project | Description |
 |---|---|
-| [**EDX Quill**](https://github.com/Edx-X11/EDX-Quill) | Document editor for Windows, macOS and Linux. Opens Word (`.docx`, `.doc`) and Google Docs, exports PDF, HTML and Markdown, and updates itself. Available on Homebrew. [Website](https://edx-x11.github.io/EDX-Quill/) |
+| [**EDX Quill**](https://github.com/Edx-X11/EDX-Quill) | Document editor for Windows, macOS and Linux. Opens Word (`.docx`, `.doc`) and Google Docs, exports PDF, HTML and Markdown, and updates itself. Available on Homebrew. [Website](https://quill.etworks.xyz/) |
 | [**rbi**](https://github.com/Edx-X11/rbi) | Cross-platform command-line tool for archiving projects, searching Minecraft seeds and inspecting VRChat world projects. [Website](https://edx-x11.github.io/rbi/) |
 | [**EDX Live Weather**](https://github.com/Edx-X11/E_DX-s-weather-script) | Live weather for VRChat worlds as a VCC package, with companion apps for Windows and Linux. [Website](https://edx-x11.github.io/E_DX-s-weather-script/) |
 | [**EDX Screen Terminal Plus**](https://github.com/Edx-X11/EDX-Screen-Terminal-Plus) | Web control panel for Minecraft servers, with an in-game companion mod for Fabric, Quilt and NeoForge. |
