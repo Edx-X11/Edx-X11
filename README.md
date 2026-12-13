@@ -2,7 +2,7 @@
 
 I build open-source desktop apps, command-line tools and VRChat world systems, with a focus on Linux. Most projects ship with installers for Windows, macOS and Linux, automated builds and tests, and a shared visual identity, [E_DX Rose](https://rose.etworks.xyz/).
 
-Every project has its own address on **[etworks.xyz](https://etworks.xyz/)**, which is also where to get in touch.
+Every project has its own address on **[etworks.xyz](https://etworks.xyz/)**, and every release is listed on its [Updates](https://etworks.xyz/updates.html) page.
 
 **Working with:** Java · C · Python · Bash · C# (UdonSharp) · JavaScript · GitHub Actions
 
@@ -16,10 +16,10 @@ Every project has its own address on **[etworks.xyz](https://etworks.xyz/)**, wh
 | [**EDX Live Weather**](https://github.com/Edx-X11/E_DX-s-weather-script) | Live weather for VRChat worlds as a VCC package, with companion apps for Windows, Linux and the browser toolbar (Chrome and Firefox). | [weather.etworks.xyz](https://weather.etworks.xyz/) |
 | [**VCC listing**](https://github.com/Edx-X11/vpm) | One VRChat Creator Companion listing for every package above. | [vpm.etworks.xyz](https://vpm.etworks.xyz/) |
 | [**EDX Screen Terminal Plus**](https://github.com/Edx-X11/EDX-Screen-Terminal-Plus) | Web control panel for Minecraft servers, with an in-game companion mod for Fabric, Quilt and NeoForge. | [mc.etworks.xyz](https://mc.etworks.xyz/) |
-| [**RBI Crate**](https://github.com/Edx-X11/rbicrate) | The `.rbicrate` archive format: a ZIP with a SHA-256 for every file, shared by rbi and EDX Quill. | |
-| [**MNH**](https://github.com/Edx-X11/MNH) | Discord bot and web dashboard for VRChat communities: account linking, levels, roles and music. | |
-| [**E_DX's Arch Install Script**](https://github.com/Edx-X11/E_DX-s-Arch-install-Script) | Automated Arch Linux installer: KDE Plasma, NVIDIA drivers, Steam and a VR-ready setup. | |
-| [**Gromfetch**](https://github.com/Edx-X11/Gromfetch) | Fast system-information tool written in C, for Linux and Windows. | |
+| [**RBI Crate**](https://github.com/Edx-X11/rbicrate) | Self-verifying archive format with a desktop viewer and packer for Windows, macOS and Linux, a Java library and a Unity tool. | [rbicrate.etworks.xyz](https://rbicrate.etworks.xyz/) |
+| [**MNH**](https://github.com/Edx-X11/MNH) | Discord bot and web dashboard for VRChat communities: account linking, levels, roles and music. | [mnh.etworks.xyz](https://mnh.etworks.xyz/) |
+| [**E_DX's Arch Install Script**](https://github.com/Edx-X11/E_DX-s-Arch-install-Script) | Automated Arch Linux installer: KDE Plasma, NVIDIA drivers, Steam and a VR-ready setup. | [repo.etworks.xyz](https://repo.etworks.xyz/) |
+| [**Gromfetch**](https://github.com/Edx-X11/Gromfetch) | Fast system-information tool written in C, for Linux and Windows. | [gromfetch.etworks.xyz](https://gromfetch.etworks.xyz/) |
 | [**E_DX Rose**](https://github.com/Edx-X11/E_DX-Rose) | Dark colour theme with ports for terminals, editors, desktops and Discord. | [rose.etworks.xyz](https://rose.etworks.xyz/) |
 
 ### Get in touch
