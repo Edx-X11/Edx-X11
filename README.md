@@ -4,7 +4,7 @@ I build open-source desktop apps, command-line tools and VRChat world systems, w
 
 To see what I make and who I am, start with my portfolio, **[maddie.etworks.xyz](https://maddie.etworks.xyz/)**. Every project has its own address on **[etworks.xyz](https://etworks.xyz/)**, and every release is listed on its [Updates](https://etworks.xyz/updates.html) page, also available as a feed.
 
-**Working with:** Java · C · Python · Bash · C# (UdonSharp) · JavaScript · GitHub Actions
+**Working with:** Java · C · Python · Bash · C# (UdonSharp) · HLSL shaders · JavaScript · GitHub Actions
 
 ### Projects
 
@@ -14,7 +14,11 @@ To see what I make and who I am, start with my portfolio, **[maddie.etworks.xyz]
 | [**RBI Archive**](https://github.com/Edx-X11/rbi) | Dependency-free command-line tool for archiving and searching project folders, surveying Minecraft seeds, checking VRChat and Unity world projects, and packing `.rbicrate` archives. | [rbi.etworks.xyz](https://rbi.etworks.xyz/) |
 | [**VideoRBI**](https://github.com/Edx-X11/VideoRBI) | Synced video players for VRChat worlds: playlists, queues, livestreams, AudioLink and access control. | [videorbi.etworks.xyz](https://videorbi.etworks.xyz/) |
 | [**EDX Live Weather**](https://github.com/Edx-X11/E_DX-s-weather-script) | Live weather for VRChat worlds as a VCC package, with companion apps for Windows, the Linux terminal and the browser toolbar (Chrome, Edge, Brave, Opera and Firefox). Has its own [wiki](https://github.com/Edx-X11/E_DX-s-weather-script/wiki). | [weather.etworks.xyz](https://weather.etworks.xyz/) |
-| [**VCC listing**](https://github.com/Edx-X11/vpm) | One VRChat Creator Companion listing for every package above. | [vpm.etworks.xyz](https://vpm.etworks.xyz/) |
+| [**RBI Seedgen**](https://github.com/Edx-X11/RBI-Seedgen) | Minecraft seeds from any text and a free seed-of-the-day API, plus seven VRChat packages: Udon Core, Studio shaders, Atmos weather, the BaaBucks currency, the World Kit (doors, Welcome Guide, Night Mode, guestbook, tip jar and more) and World Tools (LODs, room builder). | [seeds.etworks.xyz](https://seeds.etworks.xyz/) |
+| [**EDX Days**](https://github.com/Edx-X11/EDX-Days) | Type a date the way you'd say it and count the days around it, with VRChat countdown boards. | [days.etworks.xyz](https://days.etworks.xyz/) |
+| [**Daily Baa**](https://github.com/Edx-X11/Daily-Baa) | A daily game: find the sheep hiding behind a number from 1 to 100. On the web, in the terminal and in VRChat worlds. | [guess.etworks.xyz](https://guess.etworks.xyz/) |
+| [**EDX Terminal Arcade**](https://github.com/Edx-X11/EDX-Terminal-Arcade) | Retro terminal number games, plus a VRChat arcade cabinet with Tetris, Pong, Minesweeper, Mahjong and a maker for your own games. | [arcade.etworks.xyz](https://arcade.etworks.xyz/) |
+| [**VCC listing**](https://github.com/Edx-X11/vpm) | One VRChat Creator Companion listing for every VRChat package above. | [vpm.etworks.xyz](https://vpm.etworks.xyz/) |
 | [**EDX Screen Terminal Plus**](https://github.com/Edx-X11/EDX-Screen-Terminal-Plus) | Web control panel for Minecraft servers, with an in-game companion mod for Fabric, Quilt and NeoForge. | [mc.etworks.xyz](https://mc.etworks.xyz/) |
 | [**RBI Crate**](https://github.com/Edx-X11/rbicrate) | Self-verifying archive format that checks every file with SHA-256, with a desktop viewer and packer for Windows, macOS and Linux, a Java library and a Unity tool. | [rbicrate.etworks.xyz](https://rbicrate.etworks.xyz/) |
 | [**MNH**](https://github.com/Edx-X11/MNH) | Discord bot and web dashboard for VRChat communities: account linking, levels, welcomes, roles and music. | [mnh.etworks.xyz](https://mnh.etworks.xyz/) |
